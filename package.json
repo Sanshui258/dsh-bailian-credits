@@ -1,0 +1,60 @@
+{
+  "name": "dsh-bailian-credits",
+  "version": "0.4.0",
+  "description": "Shows Alibaba Cloud Model Studio Token Plan remaining Credits, today's token usage and estimated Credits in the DSH conversation.",
+  "type": "module",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md",
+    "CHANGELOG.md",
+    "LICENSE",
+    "docs",
+    "policies"
+  ],
+  "keywords": [
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "alibaba-cloud",
+    "bailian",
+    "token-plan",
+    "credits",
+    "usage"
+  ],
+  "author": "Sanshui258",
+  "license": "MIT",
+  "engines": {
+    "dsh": ">=0.3.0-rc.1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Sanshui258/dsh-bailian-credits.git"
+  },
+  "homepage": "https://github.com/Sanshui258/dsh-bailian-credits#readme",
+  "bugs": {
+    "url": "https://github.com/Sanshui258/dsh-bailian-credits/issues"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-conversation",
+        "@deepseek-ai/dsh-client-ui-settings"
+      ]
+    }
+  }
+}
