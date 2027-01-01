@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Bailian credits",
+    "description": "Shows Alibaba Cloud Model Studio Token Plan remaining Credits at the bottom of the DSH conversation; click to see today's tokens, estimated Credits and the next reset date. Personal plans require a read-only RAM AccessKey with Token Plan/BSS read-only, GenerateCLIAccessToken, and the Bailian console page permissions; enter it in Settings → Bailian credits."
+  }
+}
